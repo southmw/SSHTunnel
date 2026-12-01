@@ -24,6 +24,8 @@ icon-preview/
 profiles.json
 settings.json
 *.broken-*
+# ...but keep the VS Code workspace settings (points the C# extension at src/SSHTunnel.sln)
+!.vscode/settings.json
 
 # OS
 Thumbs.db
