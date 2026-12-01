@@ -24,8 +24,10 @@ dotnet run --project src/SSHTunnel
 dotnet build src/SSHTunnel.sln
 
 # 단일 exe 배포 (.NET 10 Desktop 런타임 필요)
-dotnet publish src/SSHTunnel -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o publish
+dotnet publish src/SSHTunnel -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:ContinuousIntegrationBuild=true -o publish
 ```
+
+`ContinuousIntegrationBuild=true`는 exe의 디버그 정보에 빌드한 PC의 폴더 경로 대신 `/_/src/...`를 넣습니다. 릴리스에 올리는 exe는 이 옵션으로 빌드합니다.
 
 설정은 `%APPDATA%\SSHTunnel`에 저장됩니다.
 
