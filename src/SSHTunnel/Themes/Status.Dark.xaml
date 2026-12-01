@@ -1,0 +1,9 @@
+<!-- Status colours for the Dark theme (docs/design.md §6.0, 스타일). Swapped by ThemeService. -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="StatusActiveBrush" Color="#6CCB5F" />
+    <SolidColorBrush x:Key="StatusConnectingBrush" Color="#FCE100" />
+    <SolidColorBrush x:Key="StatusWarningBrush" Color="#F7A35C" />
+    <SolidColorBrush x:Key="StatusErrorBrush" Color="#FF99A4" />
+    <SolidColorBrush x:Key="StatusIdleBrush" Color="#9E9E9E" />
+</ResourceDictionary>

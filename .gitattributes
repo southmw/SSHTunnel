@@ -1,0 +1,9 @@
+# Normalize line endings in the repository (files are a mix of LF and CRLF on disk).
+* text=auto
+
+# Visual Studio expects CRLF in solution files.
+*.sln text eol=crlf
+
+# Binary
+*.ico binary
+*.png binary

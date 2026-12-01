@@ -1,0 +1,30 @@
+# Build output
+bin/
+obj/
+publish/
+TestResults/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+
+# Python (test server, icon script)
+__pycache__/
+.venv/
+
+# Local test and tool output
+www/
+icon-preview/
+*.log
+
+# App data copied by mistake: DPAPI-encrypted passwords and trusted host keys (%APPDATA%\SSHTunnel)
+profiles.json
+settings.json
+*.broken-*
+
+# OS
+Thumbs.db
+Desktop.ini
